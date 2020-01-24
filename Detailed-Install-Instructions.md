@@ -1,6 +1,8 @@
 ## Raspbian GNU/Linux 10 (buster) on Raspberry Pi 4 Model B:
 
-These instruction assume the latest (September 2019) version of Raspbian is installed, available for download from: https://www.raspberrypi.org/downloads/raspbian/.  The image "Raspbian Buster with Desktop" includes many of the necessary build tools (GCC, Git, etc.) as part of the base install.  In fact, you can completely compile and run Radiative3D with just that.  (However, for the data processing and visualization tools, additional installs are detailed here.)
+#### If Raspbian installed with the "Raspbian Buster with Desktop" image from https://www.raspberrypi.org/downloads/raspbian/:
+
+Many of the necessary build tools (GCC, Git, etc.) are already installed as part of the base image.  In fact, you can completely compile and run Radiative3D with just that.  Even some of the visualization tools (e.g. `ffmpeg`) are already installed.  However, a few additional dependencies for output post-processing and visualization still need to be installed:
 
 ```
 $ sudo apt-get install octave
